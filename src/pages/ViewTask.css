@@ -1,0 +1,8 @@
+.task-View{
+    height: 90vh;
+    display: grid;
+    grid-template-columns: auto ;
+   justify-content: center;
+   align-items: center;
+ 
+}

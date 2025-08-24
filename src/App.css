@@ -1,0 +1,25 @@
+.btn-group{
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.task-show-btn{
+  background: green;
+  color: white;
+  outline: none;
+  border-color: transparent;
+  
+  border-radius: 4px;
+  padding: 8px;
+}
+.task-add-btn{
+  background: blue;
+  color: white;
+  outline: none;
+  border-color: transparent;
+  
+  border-radius: 4px;
+  padding: 8px;
+}
